@@ -36,19 +36,6 @@ The Prompt Beautifier Chrome Extension is a tool designed to enhance and beautif
 - **JavaScript**: For functionality and interactivity.
 - **Node.js**: For package management and build tools.
 
-## Project Structure
-```
-Prompt-butifier-Chrome-Extension/
-├── src/
-│   ├── background.js         // Background script for handling events
-│   ├── content.js           // Content script for interacting with web pages
-│   ├── popup.html           // HTML for the extension popup
-│   ├── popup.js             // JavaScript for the popup functionality
-│   └── styles.css           // Styles for the extension's UI
-├── manifest.json            // Chrome Extension manifest file
-├── package.json             // Node.js package file
-└── README.md                // Project documentation
-```
 
 ## Contributing
 We welcome contributions from the community! Please open issues or submit pull requests for any features or enhancements you'd like to see.
